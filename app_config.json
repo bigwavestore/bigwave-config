@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 16,
-  "updatedAt": "2026-12-28T12:27:26.441Z",
+  "configVersion": 17,
+  "updatedAt": "2026-12-28T12:34:43.166028Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -450,7 +450,7 @@
         "bannerIds": [],
         "imageUrls": [
           "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
-          "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png"
+          "https://i.postimg.cc/B6QdSz5Z/file-000000004b4491f4973737ad75e968c2.png"
         ],
         "slides": [
           {
@@ -468,7 +468,7 @@
             }
           },
           {
-            "imageUrl": "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
+            "imageUrl": "https://i.postimg.cc/B6QdSz5Z/file-000000004b4491f4973737ad75e968c2.png",
             "title": "",
             "subtitle": "",
             "buttonText": "",
