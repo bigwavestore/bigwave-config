@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 18,
-  "updatedAt": "2026-12-28T12:35:40.233Z",
+  "configVersion": 19,
+  "updatedAt": "2026-12-28T12:53:02.148Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -530,20 +530,14 @@
         "brandStyle": "rounded_square",
         "brandIds": [],
         "productIds": [
-          "10392",
-          "A14-MZMPRZ0005",
-          "V26-0WVWSW / V26-0WWWSW 090 Black",
           "V23-W574ZSC White",
-          "V21-GK.21.008A Blue",
-          "V19-2261 4D Black",
-          "V19-2281B P4 Navy",
           "I25-57216 / I24-57216 257-MD Mahogany",
-          "V25-LSCK10 Black-Black",
-          "V26-0AFWSW / V26-0AIWSW 040 Red",
-          "V24-BK0FXWSW 3473 Light Orange"
+          "I21-I015331.01.WH Blue mid used wash",
+          "TESTE",
+          "I26-I037180 Palisander"
         ],
-        "layoutMode": "grid_2_col",
-        "maxItems": 7,
+        "layoutMode": "carousel",
+        "maxItems": 50,
         "bannerIds": [],
         "imageUrls": [],
         "slides": [],
