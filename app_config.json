@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 13,
-  "updatedAt": "2026-12-28T11:40:54.232Z",
+  "configVersion": 14,
+  "updatedAt": "2026-12-28T12:04:57.415817Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -484,8 +484,8 @@
         "visible": true,
         "locked": false,
         "zIndex": 0,
-        "title": "Nova secao",
-        "subtitle": "Escolha produtos OpenCart",
+        "title": "Destaques",
+        "subtitle": "",
         "text": "",
         "imageUrl": "",
         "placeholder": "Pesquisar na Bigwave...",
@@ -500,15 +500,18 @@
         "productIds": [
           "10392",
           "A14-MZMPRZ0005",
+          "V26-0WVWSW / V26-0WWWSW 090 Black",
           "V23-W574ZSC White",
           "V21-GK.21.008A Blue",
           "V19-2261 4D Black",
           "V19-2281B P4 Navy",
           "I25-57216 / I24-57216 257-MD Mahogany",
-          "V25-LSCK10 Black-Black"
+          "V25-LSCK10 Black-Black",
+          "V26-0AFWSW / V26-0AIWSW 040 Red",
+          "V24-BK0FXWSW 3473 Light Orange"
         ],
-        "layoutMode": "carousel",
-        "maxItems": 8,
+        "layoutMode": "grid_2_col",
+        "maxItems": 7,
         "bannerIds": [],
         "imageUrls": [],
         "slides": [],
@@ -532,7 +535,7 @@
         "categoryIds": [],
         "overlayOpacity": 25,
         "textVertical": "bottom",
-        "sortMode": "manual",
+        "sortMode": "price_desc",
         "collectionButtonText": ""
       },
       {
