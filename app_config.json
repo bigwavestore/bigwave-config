@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 19,
-  "updatedAt": "2026-12-28T12:53:02.148Z",
+  "configVersion": 20,
+  "updatedAt": "2026-12-28T12:54:07.211744Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -506,7 +506,7 @@
         "collectionButtonText": ""
       },
       {
-        "id": "w_32b273b3",
+        "id": "w_ee06c111",
         "type": "product_collection",
         "order": 2,
         "widthPercent": 100,
@@ -516,8 +516,8 @@
         "visible": true,
         "locked": false,
         "zIndex": 0,
-        "title": "Destaques",
-        "subtitle": "",
+        "title": "Nova secao",
+        "subtitle": "Escolha produtos OpenCart",
         "text": "",
         "imageUrl": "",
         "placeholder": "Pesquisar na Bigwave...",
@@ -530,13 +530,13 @@
         "brandStyle": "rounded_square",
         "brandIds": [],
         "productIds": [
-          "V23-W574ZSC White",
-          "I25-57216 / I24-57216 257-MD Mahogany",
-          "I21-I015331.01.WH Blue mid used wash",
-          "TESTE",
-          "I26-I037180 Palisander"
+          "V21-GK.21.008A Blue",
+          "V22-4147068 6078 Black-Blue Sky",
+          "V21-BSH9 Black",
+          "I26-8080072 281 Brown Melange",
+          "I25-I034237.01.06 Blue Stone Washed"
         ],
-        "layoutMode": "carousel",
+        "layoutMode": "grid_2_col",
         "maxItems": 50,
         "bannerIds": [],
         "imageUrls": [],
@@ -561,7 +561,7 @@
         "categoryIds": [],
         "overlayOpacity": 25,
         "textVertical": "bottom",
-        "sortMode": "price_desc",
+        "sortMode": "manual",
         "collectionButtonText": ""
       },
       {
