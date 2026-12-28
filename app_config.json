@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 12,
-  "updatedAt": "2026-12-28T11:36:08.244Z",
+  "configVersion": 13,
+  "updatedAt": "2026-12-28T11:40:45.499982Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -507,7 +507,7 @@
           "I25-57216 / I24-57216 257-MD Mahogany",
           "V25-LSCK10 Black-Black"
         ],
-        "layoutMode": "grid_2_col",
+        "layoutMode": "carousel",
         "maxItems": 8,
         "bannerIds": [],
         "imageUrls": [],
