@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 9,
-  "updatedAt": "2026-12-28T10:23:45.866Z",
+  "configVersion": 10,
+  "updatedAt": "2026-12-28T11:08:22.854Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -414,7 +414,11 @@
         "fontSizeSp": 16,
         "buttonColor": "#111111",
         "buttonTextColor": "#FFFFFF",
-        "categoryIds": []
+        "categoryIds": [],
+        "overlayOpacity": 25,
+        "textVertical": "bottom",
+        "sortMode": "manual",
+        "collectionButtonText": ""
       }
     ]
   },
@@ -430,5 +434,11 @@
   "announcements": [],
   "settings": {
     "notificationCampaignsEnabled": true
+  },
+  "catalogIndex": {
+    "updatedAt": "",
+    "products": [],
+    "categories": [],
+    "brands": []
   }
 }
