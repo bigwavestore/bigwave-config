@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 15,
-  "updatedAt": "2026-12-28T12:25:59.979Z",
+  "configVersion": 16,
+  "updatedAt": "2026-12-28T12:27:26.441Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -421,11 +421,11 @@
         "collectionButtonText": ""
       },
       {
-        "id": "w_75aa8325",
-        "type": "single_banner",
+        "id": "w_401b404b",
+        "type": "banner_carousel",
         "order": 1,
         "widthPercent": 100,
-        "heightDp": 560,
+        "heightDp": 498,
         "cornerRadiusDp": 18,
         "paddingDp": 0,
         "visible": true,
@@ -449,9 +449,24 @@
         "maxItems": 8,
         "bannerIds": [],
         "imageUrls": [
+          "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
           "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png"
         ],
         "slides": [
+          {
+            "imageUrl": "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
+            "title": "",
+            "subtitle": "",
+            "buttonText": "",
+            "buttonColor": "#111111",
+            "textColor": "#FFFFFF",
+            "textAlign": "start",
+            "textVertical": "bottom",
+            "action": {
+              "type": "none",
+              "value": ""
+            }
+          },
           {
             "imageUrl": "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
             "title": "",
