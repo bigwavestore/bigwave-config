@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "configVersion": 14,
-  "updatedAt": "2026-12-28T12:05:01.505Z",
+  "configVersion": 15,
+  "updatedAt": "2026-12-28T12:25:49.970367Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -421,8 +421,8 @@
         "collectionButtonText": ""
       },
       {
-        "id": "w_a7e42919",
-        "type": "banner_carousel",
+        "id": "w_75aa8325",
+        "type": "single_banner",
         "order": 1,
         "widthPercent": 100,
         "heightDp": 560,
@@ -434,7 +434,7 @@
         "title": "Banner",
         "subtitle": "",
         "text": "",
-        "imageUrl": "",
+        "imageUrl": "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
         "placeholder": "Pesquisar na Bigwave...",
         "websiteUrl": "https://bigwavestore.com",
         "showGlobe": true,
@@ -448,8 +448,25 @@
         "layoutMode": "grid_2_col",
         "maxItems": 8,
         "bannerIds": [],
-        "imageUrls": [],
-        "slides": [],
+        "imageUrls": [
+          "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png"
+        ],
+        "slides": [
+          {
+            "imageUrl": "https://bigwavestore.com/image/cache/catalog/Banners/NATAL%202026-1903x600.png",
+            "title": "",
+            "subtitle": "",
+            "buttonText": "",
+            "buttonColor": "#111111",
+            "textColor": "#FFFFFF",
+            "textAlign": "start",
+            "textVertical": "bottom",
+            "action": {
+              "type": "none",
+              "value": ""
+            }
+          }
+        ],
         "autoScrollSeconds": 4,
         "action": {
           "type": "none",
