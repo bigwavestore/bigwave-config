@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "configVersion": 7,
-  "updatedAt": "2026-12-28T10:22:09.580Z",
+  "updatedAt": "2026-12-28T10:22:59.678Z",
   "forceUpdate": false,
   "updateRequired": false,
   "updateSummary": [
@@ -539,7 +539,7 @@
         "brandStyle": "rounded_square",
         "brandIds": [],
         "productIds": [],
-        "layoutMode": "grid_2_col",
+        "layoutMode": "carousel",
         "maxItems": 8,
         "bannerIds": [],
         "imageUrls": [],
